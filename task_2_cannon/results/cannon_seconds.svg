@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="28" text-anchor="middle" font-family="Arial" font-size="18">cannon: Время выполнения</text>
+<line x1="75" y1="375" x2="695" y2="375" stroke="#444"/>
+<line x1="75" y1="55" x2="75" y2="375" stroke="#444"/>
+<text x="360.0" y="425" text-anchor="middle" font-family="Arial" font-size="13">Число процессов</text>
+<text x="18" y="220.0" transform="rotate(-90 18 220.0)" text-anchor="middle" font-family="Arial" font-size="13">Время, с</text>
+<line x1="75" y1="375.0" x2="695" y2="375.0" stroke="#e5e7eb"/>
+<text x="67" y="379.0" text-anchor="end" font-family="Arial" font-size="11">0</text>
+<line x1="75" y1="295.0" x2="695" y2="295.0" stroke="#e5e7eb"/>
+<text x="67" y="299.0" text-anchor="end" font-family="Arial" font-size="11">0.00253</text>
+<line x1="75" y1="215.0" x2="695" y2="215.0" stroke="#e5e7eb"/>
+<text x="67" y="219.0" text-anchor="end" font-family="Arial" font-size="11">0.00507</text>
+<line x1="75" y1="135.0" x2="695" y2="135.0" stroke="#e5e7eb"/>
+<text x="67" y="139.0" text-anchor="end" font-family="Arial" font-size="11">0.0076</text>
+<line x1="75" y1="55.0" x2="695" y2="55.0" stroke="#e5e7eb"/>
+<text x="67" y="59.0" text-anchor="end" font-family="Arial" font-size="11">0.0101</text>
+<text x="230.0" y="395" text-anchor="middle" font-family="Arial" font-size="11">1</text>
+<text x="695.0" y="395" text-anchor="middle" font-family="Arial" font-size="11">4</text>
+<polyline points="230.0,364.4 695.0,366.1" fill="none" stroke="#155e75" stroke-width="2.5"/>
+<circle cx="230.0" cy="364.4" r="4" fill="#155e75"/>
+<circle cx="695.0" cy="366.1" r="4" fill="#155e75"/>
+<text x="685" y="55" text-anchor="end" font-family="Arial" font-size="12" fill="#155e75">N = 128</text>
+<polyline points="230.0,282.9 695.0,349.0" fill="none" stroke="#be123c" stroke-width="2.5"/>
+<circle cx="230.0" cy="282.9" r="4" fill="#be123c"/>
+<circle cx="695.0" cy="349.0" r="4" fill="#be123c"/>
+<text x="685" y="73" text-anchor="end" font-family="Arial" font-size="12" fill="#be123c">N = 256</text>
+<polyline points="230.0,89.3 695.0,291.2" fill="none" stroke="#6d28d9" stroke-width="2.5"/>
+<circle cx="230.0" cy="89.3" r="4" fill="#6d28d9"/>
+<circle cx="695.0" cy="291.2" r="4" fill="#6d28d9"/>
+<text x="685" y="91" text-anchor="end" font-family="Arial" font-size="12" fill="#6d28d9">N = 384</text>
+</svg>
